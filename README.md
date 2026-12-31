@@ -16,6 +16,8 @@ Namaste 🙏🏻 I build web apps and free coding courses. Backend is my favouri
   <tr>
     <td colspan="2" align="center"><a href="https://vidya-vritti.netlify.app"><img src="img/vidya.jpg" width="400" alt="Vidya-Vritti"></a><h3><a href="https://vidya-vritti.netlify.app">Vidya-Vritti</a></h3>A scholarship portal, built by a team of six.</td>
   </tr>
+   <td colspan="2" align="center"><a href="https://haze-cmyk.github.io/build-neural-net/"><img src="img/vidya.jpg" width="400" alt="Neural net"></a><h3><a href="https://haze-cmyk.github.io/build-neural-net/">Build Neural net</a></h3>A free course where you build a neural net that reads the letters and digits you draw and learns to play small games.</td>
+  </tr>
 </table>
 
 </div>
