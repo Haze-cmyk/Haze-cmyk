@@ -4,7 +4,7 @@
 
 Namaste 🙏🏻 I build web apps and free coding courses. Backend is my favourite part.
 
-<a href="https://haze-cmyk.github.io"><img src="img/portfolio.svg" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/jayexh/"><img src="img/linkedin.svg" alt="LinkedIn"></a> <a href="https://www.instagram.com/jayexh.thakur/"><img src="img/instagram.svg" alt="Instagram"></a> <a href="mailto:jayexhx01@gmail.com"><img src="img/email.svg" alt="Email"></a>
+<a href="https://haze-cmyk.github.io"><img src="img/portfolio.svg" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/jayexh/"><img src="img/linkedin.svg" alt="LinkedIn"></a> <a href="https://www.instagram.com/jayexh.thakur/"><img src="img/instagram.svg" alt="Instagram"></a> <a href="mailto:jayexhx01@gmail.com"><img src="img/email.svg" alt="Email"></a> <a href="https://haze-cmyk.github.io/#music"><img src="img/music.svg" alt="Music"></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="img/stack-dark.svg"><img src="img/stack-light.svg" width="620" alt="Python, TypeScript, JavaScript, C++, Node, Express, FastAPI, MongoDB, React, HTML, CSS and Arch Linux"></picture>
 
