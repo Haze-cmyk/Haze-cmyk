@@ -14,8 +14,7 @@ Namaste 🙏🏻 I build web apps and free coding courses. Backend is my favouri
     <td width="50%" align="center"><a href="https://haze-cmyk.github.io/build-llm/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/llm-dark.jpg"><img src="img/llm.jpg" alt="First Stop LLM"></picture></a><h3><a href="https://haze-cmyk.github.io/build-llm/">First Stop LLM</a></h3>Build and train your own small GPT.</td>
   </tr>
   <tr>
-    <td align="center"><a href="https://vidya-vritti.netlify.app"><img src="img/vidya.jpg" alt="Vidya-Vritti"></a><h3><a href="https://vidya-vritti.netlify.app">Vidya-Vritti</a></h3>A scholarship portal, built by a team of six.</td>
-    <td align="center"><a href="https://github.com/Haze-cmyk/Agastya"><img src="img/ship.svg" alt="Agastya"></a><h3><a href="https://github.com/Haze-cmyk/Agastya">Agastya</a></h3>Finds ship speeds that cut cost and emissions.</td>
+    <td colspan="2" align="center"><a href="https://vidya-vritti.netlify.app"><img src="img/vidya.jpg" width="400" alt="Vidya-Vritti"></a><h3><a href="https://vidya-vritti.netlify.app">Vidya-Vritti</a></h3>A scholarship portal, built by a team of six.</td>
   </tr>
 </table>
 
