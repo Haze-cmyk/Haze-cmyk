@@ -14,7 +14,8 @@ Namaste 🙏🏻 I build web apps and free coding courses. Backend is my favouri
     <td width="50%" align="center"><a href="https://haze-cmyk.github.io/build-llm/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/llm-dark.jpg"><img src="img/llm.jpg" alt="First Stop LLM"></picture></a><h3><a href="https://haze-cmyk.github.io/build-llm/">First Stop LLM</a></h3>Build and train your own small GPT.</td>
   </tr>
   <tr>
-    <td colspan="2" align="center"><a href="https://vidya-vritti.netlify.app"><img src="img/vidya.jpg" width="400" alt="Vidya-Vritti"></a><h3><a href="https://vidya-vritti.netlify.app">Vidya-Vritti</a></h3>A scholarship portal, built by a team of six.</td>
+    <td width="50%" align="center"><a href="https://haze-cmyk.github.io/build-neural-net/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/nets-dark.jpg"><img src="img/nets.jpg" alt="First Stop Neural Nets"></picture></a><h3><a href="https://haze-cmyk.github.io/build-neural-net/">First Stop Neural Nets</a></h3>Build a net that reads your handwriting.</td>
+    <td width="50%" align="center"><a href="https://vidya-vritti.netlify.app"><img src="img/vidya.jpg" alt="Vidya-Vritti"></a><h3><a href="https://vidya-vritti.netlify.app">Vidya-Vritti</a></h3>A scholarship portal, built by a team of six.</td>
   </tr>
 </table>
 
